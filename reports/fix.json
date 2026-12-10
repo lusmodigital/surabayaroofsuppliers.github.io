@@ -1,0 +1,3723 @@
+{
+  "site": "",
+  "generated": "2026-12-10",
+  "items": [
+    {
+      "url": "/author/admin/",
+      "score": 63,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/author/admin/page/10/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/author/admin/page/11/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/author/admin/page/12/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/author/admin/page/13/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/author/admin/page/14/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/author/admin/page/15/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/author/admin/page/16/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/author/admin/page/17/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/author/admin/page/19/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/author/admin/page/2/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/author/admin/page/20/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/author/admin/page/21/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/author/admin/page/22/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/author/admin/page/23/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/author/admin/page/24/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/author/admin/page/25/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/author/admin/page/26/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/author/admin/page/27/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/author/admin/page/3/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/author/admin/page/4/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/author/admin/page/5/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/author/admin/page/6/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/author/admin/page/7/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/author/admin/page/8/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/author/admin/page/9/",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "robots_meta",
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/category/uncategorized/",
+      "score": 76,
+      "verdict": "FIX-FIRST",
+      "failing": [
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-ambon",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-badung",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-bali",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-bangkalan",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-bangli",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-banyuwangi",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-batu",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-baubau",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-bitung",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-blitar",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-bojonegoro",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-bondowoso",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-buleleng",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-buru",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-denpasar",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-gianyar",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-gorontalo",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-gresik",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-jayapura",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-jayawijaya",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-jember",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-jembrana",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-jombang-2",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-jombang",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-karangasem",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-kediri",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-kendari",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-klungkung",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-kotamobagu",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-lamongan",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-lanny-jaya",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-lumajang",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-madiun",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-magetan",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-makassar",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-malang",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-maluku",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-manado",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-merauke",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-mimika",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-mojokerto",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-nabire",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-nganjuk",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-ngawi",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-pacitan",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-palopo",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-palu",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-pamekasan",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-papua",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-parepare",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-pasuruan",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-ponorogo",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-probolinggo",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-puncak-jaya",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-puncak",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-sampang",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-seram",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-sidoarjo",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-situbondo",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-sumenep",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-surabaya",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-tabanan",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-tolikara",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-trenggalek",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-tuban",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-tulungagung",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal-yahukimo",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-aspal",
+      "score": 75,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/genteng-aspal/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-ambon",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-badung",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-bali",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-bangkalan",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-bangli",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-banyuwangi",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-batu",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-baubau",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-bitung",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-blitar",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-bojonegoro",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-bondowoso",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-buleleng",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-buru",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-denpasar",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-gianyar",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-gorontalo",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-gresik",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-jayapura",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-jayawijaya",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-jember",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-jembrana",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-jombang-2",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-jombang",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-karangasem",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-kediri",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-kendari",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-klungkung",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-kotamobagu",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-lamongan",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-lanny-jaya",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-lumajang",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-madiun",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-magetan",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-makassar",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-malang",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-maluku",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-manado",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-merauke",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-mimika",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-mojokerto",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-nabire",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-nganjuk",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-ngawi",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-pacitan",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-palopo",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-palu",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-pamekasan",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-papua",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-parepare",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-pasuruan",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-ponorogo",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-probolinggo",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-puncak-jaya",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-puncak",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-sampang",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-seram",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-sidoarjo",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-situbondo",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-sumenep",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-surabaya",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-tabanan",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-tolikara",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-trenggalek",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-tuban",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-tulungagung",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik-yahukimo",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-keramik",
+      "score": 71,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/genteng-keramik/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/genteng-metal-ambon",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-badung",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-bali",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-bangkalan",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-bangli",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-banyuwangi",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-batu",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-baubau",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-bitung",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-blitar",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-bojonegoro",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-bondowoso",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-buleleng",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-buru",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-denpasar",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-gianyar",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-gorontalo",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-gresik",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-jayapura",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-jayawijaya",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-jember",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-jembrana",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-jombang-2",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-jombang",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-karangasem",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-kediri",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-kendari",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-klungkung",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-kotamobagu",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-lamongan",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-lanny-jaya",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-lumajang",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-madiun",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-magetan",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-makassar",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-malang",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-maluku",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-manado",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-merauke",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-mimika",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-mojokerto",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-nabire",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-nganjuk",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-ngawi",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-pacitan",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-palopo",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-palu",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-pamekasan",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-papua",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-parepare",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-pasuruan",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-ponorogo",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-probolinggo",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-puncak-jaya",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-puncak",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-sampang",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-seram",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-sidoarjo",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-situbondo",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-sumenep",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-surabaya",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-tabanan",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-tolikara",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-trenggalek",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-tuban",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-tulungagung",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal-yahukimo",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-metal",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-ambon",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-badung",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-bali",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-bangkalan",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-bangli",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-banyuwangi",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-batu",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-baubau",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-bitung",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-blitar",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-bojonegoro",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-bondowoso",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-buleleng",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-buru",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-gianyar",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-gorontalo",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-gresik",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-jayapura",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-jayawijaya",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-jember",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-jembrana",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-jombang-2",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-jombang",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-karangasem",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-kediri",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-kendari",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-klungkung",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-kotamobagu",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-lamongan",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-lanny-jaya",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-lumajang",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-madiun",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-magetan",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-makassar",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-malang",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-maluku",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-manado",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-merauke",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-mimika",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-mojokerto",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-nabire",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-nganjuk",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-ngawi",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-pacitan",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-palu",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-pamekasan",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-papua",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-parepare",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-pasuruan",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-ponorogo",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-probolinggo",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-puncak-jaya",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-puncak",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-sampang",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-seram",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-sidoarjo",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-situbondo",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-sumenep",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-surabaya",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-tabanan",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-tolikara",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-trenggalek",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-tuban",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-tulungagung",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat-yahukimo",
+      "score": 64,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "title"
+      ]
+    },
+    {
+      "url": "/genteng-tanah-liat",
+      "score": 66,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "meta_description"
+      ]
+    },
+    {
+      "url": "/hello-world",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title"
+      ]
+    },
+    {
+      "url": "/kontak",
+      "score": 59,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title"
+      ]
+    },
+    {
+      "url": "/projects/attachment/genteng-aspal-murah/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/projects/attachment/genteng-keramik-murah/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/projects/attachment/genteng-metal-murah/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/projects/attachment/genteng-tanah-liat-murah/",
+      "score": 52,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count",
+        "title",
+        "meta_description",
+        "structured_data"
+      ]
+    },
+    {
+      "url": "/tentang",
+      "score": 63,
+      "verdict": "NOT-INDEXABLE",
+      "failing": [
+        "canonical",
+        "sitemap",
+        "indegree",
+        "click_depth",
+        "word_count"
+      ]
+    }
+  ]
+}
